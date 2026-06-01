@@ -1,27 +1,29 @@
-# Hola, soy Lucas Epherra 👋
+# Hi, I'm Lucas Epherra 👋
 
 ### Frontend Developer | React | Next.js | TypeScript | JavaScript
 
-Soy desarrollador frontend enfocado en construir interfaces modernas, responsivas y orientadas a resolver problemas reales.
+I'm a frontend developer focused on building modern, responsive and useful web interfaces that solve real-world problems.
 
-Trabajo principalmente con **React**, **Next.js**, **JavaScript**, **TypeScript**, **Tailwind CSS** y herramientas modernas del ecosistema web. Me interesa especialmente desarrollar productos útiles relacionados con gestión operativa, digitalización de procesos, monitoreo, automatización y mejora de flujos de trabajo.
+I mainly work with **React**, **Next.js**, **JavaScript**, **TypeScript**, **Tailwind CSS** and modern tools from the web development ecosystem. I'm especially interested in building practical products related to operations management, process digitalization, monitoring, automation and workflow improvement.
 
-Actualmente sigo fortaleciendo mis bases técnicas, construyendo proyectos reales y participando en simulaciones profesionales donde aplico prácticas de desarrollo colaborativo, integración con APIs, deploys, documentación y control de versiones.
+I'm currently strengthening my technical foundations, building real projects and participating in professional simulations where I apply collaborative development practices, API integration, deployment workflows, documentation and version control.
 
----
-
-## 🚀 Sobre mí
-
-- 💻 Desarrollo interfaces con **HTML, CSS, JavaScript, React y Next.js**
-- ⚙️ Trabajo con **Git, GitHub, APIs REST, Firebase, Supabase, Vercel, Netlify y Render**
-- 🧩 Me enfoco en componentes reutilizables, código mantenible y buenas prácticas de arquitectura frontend
-- 📱 Priorizo diseño responsive, accesibilidad, claridad visual y experiencia de usuario
-- 🌍 Cuento con inglés profesional para comunicación, documentación y lectura técnica
-- 🛟 También soy socorrista, experiencia que fortaleció mi toma de decisiones bajo presión, responsabilidad y resolución de problemas reales
+Based in Argentina · Spanish native · Professional English · Open to remote opportunities
 
 ---
 
-## 🧰 Tecnologías y herramientas
+## 🚀 About me
+
+- 💻 I build interfaces with **HTML, CSS, JavaScript, React and Next.js**
+- ⚙️ I work with **Git, GitHub, REST APIs, Firebase, Supabase, Vercel, Netlify and Render**
+- 🧩 I focus on reusable components, maintainable code and good frontend architecture practices
+- 📱 I prioritize responsive design, accessibility, visual clarity and user experience
+- 🌍 I have professional English skills for communication, documentation and technical reading
+- 🛟 I'm also a lifeguard, a background that strengthened my decision-making under pressure, responsibility and real-world problem solving
+
+---
+
+## 🧰 Technologies and tools
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
@@ -41,15 +43,15 @@ Actualmente sigo fortaleciendo mis bases técnicas, construyendo proyectos reale
 
 ---
 
-## 📌 Proyectos destacados
+## 📌 Featured projects
 
 ### 🏭 OpsCore
 
-Aplicación web desarrollada en equipo para la gestión de incidentes operativos en entornos industriales.
+Team-built web application for managing operational incidents in industrial environments.
 
-El proyecto permite digitalizar reportes, gestionar roles, asignar técnicos, consultar incidentes, visualizar métricas operativas y mejorar la trazabilidad de los procesos internos.
+The project helps digitalize reports, manage role-based workflows, assign technicians, track incidents, visualize operational metrics and improve the traceability of internal processes.
 
-**Stack:** Next.js, React, JavaScript, Tailwind CSS, API REST, Django REST, Render, Vercel.
+**Stack:** Next.js, React, JavaScript, Tailwind CSS, REST API, Django REST, Render, Vercel.
 
 🔗 Repo: https://github.com/No-Country-simulation/S04-26-Equipo-19-Web-App-Development
 
@@ -57,20 +59,20 @@ El proyecto permite digitalizar reportes, gestionar roles, asignar técnicos, co
 
 ### ⚖️ Estudio Jurídico Lachat
 
-Landing profesional para un estudio jurídico, desarrollada con foco en identidad visual, experiencia de usuario, performance y captación de consultas.
+Professional landing page for a legal studio, built with a strong focus on visual identity, user experience, performance and contact conversion.
 
-Incluye formulario de contacto funcional, carga de archivos, integración con Supabase y envío de emails transaccionales.
+Includes a functional contact form, file uploads, Supabase integration and transactional email delivery.
 
 **Stack:** Next.js, TypeScript, Tailwind CSS v4, Supabase, Resend, Vercel.
 
 🔗 Repo: https://github.com/Lucas-Epherra/estudio-lachat-next  
-🌐 Web: https://www.estudiolachat.com.ar/
+🌐 Website: https://www.estudiolachat.com.ar/
 
 ---
 
 ### 🛒 Rescue Store
 
-E-commerce moderno desarrollado con React y Firebase. Incluye autenticación, carrito persistente, checkout protegido y gestión de órdenes con Firestore.
+Modern e-commerce project built with React and Firebase. Includes authentication, persistent cart, protected checkout and order management with Firestore.
 
 **Stack:** React, Firebase, CSS, Netlify.
 
@@ -81,7 +83,7 @@ E-commerce moderno desarrollado con React y Firebase. Incluye autenticación, ca
 
 ### 🏖️ Playa Segura
 
-Aplicación orientada a digitalizar registros operativos de servicios de guardavidas. Permite organizar información por turnos, registrar incidentes y mejorar la trazabilidad operativa.
+Application focused on digitalizing operational records for lifeguard services. It helps organize shift information, register incidents and improve operational traceability.
 
 **Stack:** JavaScript, React, CSS, LocalStorage, Netlify.
 
@@ -92,7 +94,7 @@ Aplicación orientada a digitalizar registros operativos de servicios de guardav
 
 ### 🌊 Beach Monitoring App
 
-Dashboard de monitoreo de playa pensado para socorristas, con datos útiles para evaluar condiciones climáticas y marítimas.
+Beach monitoring dashboard designed for lifeguards, providing useful data to evaluate weather and sea conditions.
 
 **Stack:** JavaScript, Bootstrap, Open-Meteo API, GitHub Pages.
 
@@ -103,25 +105,25 @@ Dashboard de monitoreo de playa pensado para socorristas, con datos útiles para
 
 ### 👨‍💻 Portfolio
 
-Portfolio personal donde presento mis proyectos, experiencia, perfil profesional y camino como desarrollador frontend.
+Personal portfolio where I present my projects, experience, professional profile and growth path as a frontend developer.
 
 🔗 Repo: https://github.com/Lucas-Epherra/Portfolio  
-🌐 Web: https://www.lucasepherra.com.ar/
+🌐 Website: https://www.lucasepherra.com.ar/
 
 ---
 
-## 🎯 Actualmente estoy enfocado en
+## 🎯 Current focus
 
-- Profundizar en **React**, **Next.js** y **TypeScript**
-- Mejorar arquitectura frontend, componentes reutilizables y buenas prácticas
-- Construir proyectos reales con impacto práctico
-- Integrar frontend con APIs, bases de datos y servicios externos
-- Documentar mejor mis proyectos mediante READMEs, casos de estudio y demos
-- Conseguir mi primera experiencia laboral formal dentro del área IT
+- Deepening my skills in **React**, **Next.js** and **TypeScript**
+- Improving frontend architecture, reusable components and clean development practices
+- Building real projects with practical impact
+- Integrating frontend applications with APIs, databases and external services
+- Improving project documentation through READMEs, case studies and demos
+- Getting my first formal professional experience in the IT industry
 
 ---
 
-## 📫 Contacto
+## 📫 Contact
 
 - LinkedIn: https://www.linkedin.com/in/lucas-epherra
 - Portfolio: https://www.lucasepherra.com.ar/
@@ -129,4 +131,4 @@ Portfolio personal donde presento mis proyectos, experiencia, perfil profesional
 
 ---
 
-> Construyo proyectos con foco en utilidad real, aprendizaje constante y mejora continua.
+> I build projects focused on real-world utility, continuous learning and constant improvement.
