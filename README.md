@@ -1,7 +1,7 @@
 
 # Hi, I'm Lucas Epherra 👋
 
-## Front-End / Full Stack Developer Junior
+## Full Stack Developer
 
 I build modern, responsive and useful web applications with a strong focus on real-world products, clean UI, maintainable code and continuous improvement.
 
